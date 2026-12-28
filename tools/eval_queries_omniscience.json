@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "project": "OMNISCIENCE",
+    "author": "Lázaro López Paz, innovador, El Prat de Llobregat, Barcelona, España (con asistencia de IA)",
+    "orcid": "0000-0001-8601-1963",
+    "license": "CC BY 4.0",
+    "references": [
+      "arXiv:2612.01130v2",
+      "arXiv:2612.36692v1"
+    ]
+  },
+  "queries": [
+    {
+      "query_id": "OMNI-01",
+      "hop_type": "single",
+      "question": "¿Cuál es la escala de niveles de evidencia E0 a E6 en OMNISCIENCE y de qué fuente canónica proviene?",
+      "relevant_docs": [
+        "campanas_locales/escala_E0_E6"
+      ]
+    },
+    {
+      "query_id": "OMNI-02",
+      "hop_type": "single",
+      "question": "¿Qué modelo uMLIP y qué configuración de precisión en CPU se usó en C-MAT-001?",
+      "relevant_docs": [
+        "campanas_locales/C-MAT-001/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-03",
+      "hop_type": "single",
+      "question": "¿Cuál es la cronología y el prereg_sha256 congelado de la campaña C-MAT-002?",
+      "relevant_docs": [
+        "campanas_locales/C-MAT-002/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-04",
+      "hop_type": "single",
+      "question": "¿Qué licencias y estructura de reproducibilidad tiene el paquete C-VIB-001?",
+      "relevant_docs": [
+        "campaigns/C-VIB-001/README"
+      ]
+    },
+    {
+      "query_id": "OMNI-05",
+      "hop_type": "single",
+      "question": "¿Qué mide INN-01 con MACE-MP-0 como compuerta de validez armónica a 300 K?",
+      "relevant_docs": [
+        "campanas_locales/innovacion/INN-01/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-06",
+      "hop_type": "single",
+      "question": "¿Qué relación estudia INN-03 entre la profundidad del doble pozo y Tc en perovskitas ABX3?",
+      "relevant_docs": [
+        "campanas_locales/innovacion/INN-03/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-07",
+      "hop_type": "single",
+      "question": "¿Cómo evalúa INN-05 el solapamiento de DOS fonónica como prefiltro de conductancia térmica de interfaz?",
+      "relevant_docs": [
+        "campanas_locales/innovacion/INN-05/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-08",
+      "hop_type": "single",
+      "question": "¿Cómo se puntúan las 16 candidatas y las ideas adyacentes ADJ-01 a ADJ-03 en la cartera de innovación?",
+      "relevant_docs": [
+        "campanas_locales/innovacion/cartera_innovacion"
+      ]
+    },
+    {
+      "query_id": "OMNI-09",
+      "hop_type": "multi",
+      "question": "¿Por qué C-VIB-001 pasó al nivel E3 en la línea base de evidencia y cómo se define E3 en la escala E0-E6?",
+      "relevant_docs": [
+        "campanas_locales/resumen_baseline",
+        "campanas_locales/escala_E0_E6"
+      ]
+    },
+    {
+      "query_id": "OMNI-10",
+      "hop_type": "multi",
+      "question": "¿Cómo se conectan el pipeline MACE-MP-0 de C-MAT-001 y la cartera de innovación con los resultados de INN-01?",
+      "relevant_docs": [
+        "campanas_locales/C-MAT-001/informe_resultados",
+        "campanas_locales/innovacion/cartera_innovacion",
+        "campanas_locales/innovacion/INN-01/informe_resultados"
+      ]
+    },
+    {
+      "query_id": "OMNI-11",
+      "hop_type": "single",
+      "question": "¿Qué contiene el documento único de publicación OMNISCIENCE_PUBLICACION_v1.0.0?",
+      "relevant_docs": [
+        "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+      ]
+    },
+    {
+      "query_id": "OMNI-12",
+      "hop_type": "single",
+      "question": "¿Dónde se registran los avances cronológicos de las campañas locales de OMNISCIENCE?",
+      "relevant_docs": [
+        "campanas_locales/log_avances"
+      ]
+    }
+  ]
+}
