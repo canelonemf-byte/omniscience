@@ -1,0 +1,1154 @@
+{
+  "repo": "omniscience",
+  "corpus_doc_count": 24,
+  "duplicate_doc_count": 4,
+  "query_count": 12,
+  "config": {
+    "top_k": 3,
+    "max_excerpt_chars": 1200,
+    "max_new_tokens": 160,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "ppr_alpha": 0.85,
+    "ppr_iters": 20,
+    "ppr_seed_k": 5,
+    "title_anchor_weight": 3.0,
+    "cooc_edge_weight": 1.0,
+    "deduplicate": true
+  },
+  "config_sha256": "2c091e47d03b313bef40106a7b59b00f9d69081fe3f6203bff8c67dffc45d61f",
+  "modes": [
+    {
+      "mode": "bm25",
+      "recall_at_1": 0.6528,
+      "recall_at_3": 0.8611,
+      "recall_at_5": 0.8889,
+      "mrr": 0.8333,
+      "structural_usability_rate": 0.8333,
+      "citation_precision": 1.0,
+      "citation_grounded_response_rate": 0.8333,
+      "output_budget_saturation_rate": 0.0833,
+      "index_time_ms": 7.082,
+      "mean_query_latency_ms": 0.233,
+      "p95_query_latency_ms": 0.379,
+      "mean_prompt_tokens": 573.6,
+      "mean_generated_tokens": 145.5,
+      "mean_ttft_ms": 2.186,
+      "mean_e2e_latency_ms": 2.597,
+      "mean_tokens_per_s": 62432.7,
+      "peak_ram_mb": 0.359,
+      "per_query": [
+        {
+          "query_id": "OMNI-01",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.357,
+          "e2e_latency_ms": 3.09
+        },
+        {
+          "query_id": "OMNI-02",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN",
+            "campanas_locales/innovacion/cartera_innovacion"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN",
+            "campanas_locales/innovacion/cartera_innovacion"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.226,
+          "e2e_latency_ms": 2.728
+        },
+        {
+          "query_id": "OMNI-03",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/C-MAT-002/prereg_C-MAT-002",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/C-MAT-002/prereg_C-MAT-002"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.171,
+          "e2e_latency_ms": 2.298
+        },
+        {
+          "query_id": "OMNI-04",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campaigns/C-VIB-001/README",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campaigns/C-VIB-001/README_vibraciones"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "campaigns/C-VIB-001/README_vibraciones",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.222,
+          "e2e_latency_ms": 2.041
+        },
+        {
+          "query_id": "OMNI-05",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA",
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.282,
+          "e2e_latency_ms": 2.776
+        },
+        {
+          "query_id": "OMNI-06",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 0.188,
+          "e2e_latency_ms": 2.725
+        },
+        {
+          "query_id": "OMNI-07",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.3333,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/INN-05/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-05/informe_resultados",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 0.256,
+          "e2e_latency_ms": 3.031
+        },
+        {
+          "query_id": "OMNI-08",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.189,
+          "e2e_latency_ms": 2.814
+        },
+        {
+          "query_id": "OMNI-09",
+          "hop_type": "multi",
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 0.379,
+          "e2e_latency_ms": 2.703
+        },
+        {
+          "query_id": "OMNI-10",
+          "hop_type": "multi",
+          "recall_at_1": 0.3333,
+          "recall_at_3": 0.3333,
+          "recall_at_5": 0.6667,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.27,
+          "e2e_latency_ms": 2.606
+        },
+        {
+          "query_id": "OMNI-11",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.132,
+          "e2e_latency_ms": 2.165
+        },
+        {
+          "query_id": "OMNI-12",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "rr": 0.1667,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/escala_E0_E6"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 0.128,
+          "e2e_latency_ms": 2.187
+        }
+      ]
+    },
+    {
+      "mode": "ppr_graph",
+      "recall_at_1": 0.5694,
+      "recall_at_3": 0.8056,
+      "recall_at_5": 0.9722,
+      "mrr": 0.7694,
+      "structural_usability_rate": 1.0,
+      "citation_precision": 1.0,
+      "citation_grounded_response_rate": 1.0,
+      "output_budget_saturation_rate": 0.1667,
+      "index_time_ms": 7.257,
+      "mean_query_latency_ms": 10.394,
+      "p95_query_latency_ms": 11.206,
+      "mean_prompt_tokens": 577.2,
+      "mean_generated_tokens": 148.5,
+      "mean_ttft_ms": 2.191,
+      "mean_e2e_latency_ms": 12.775,
+      "mean_tokens_per_s": 63172.0,
+      "peak_ram_mb": 0.455,
+      "per_query": [
+        {
+          "query_id": "OMNI-01",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.131,
+          "e2e_latency_ms": 12.299
+        },
+        {
+          "query_id": "OMNI-02",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.3333,
+          "retrieved_ids": [
+            "campanas_locales/log_avances",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/C-MAT-001/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 11.194,
+          "e2e_latency_ms": 13.487
+        },
+        {
+          "query_id": "OMNI-03",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances",
+            "campanas_locales/C-MAT-002/prereg_C-MAT-002"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 10.384,
+          "e2e_latency_ms": 12.574
+        },
+        {
+          "query_id": "OMNI-04",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campaigns/C-VIB-001/README",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "campanas_locales/resumen_baseline",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 11.206,
+          "e2e_latency_ms": 13.416
+        },
+        {
+          "query_id": "OMNI-05",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.265,
+          "e2e_latency_ms": 12.583
+        },
+        {
+          "query_id": "OMNI-06",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/cartera_innovacion"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/cartera_innovacion"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.402,
+          "e2e_latency_ms": 13.182
+        },
+        {
+          "query_id": "OMNI-07",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "rr": 0.2,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/cartera_innovacion"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.365,
+          "e2e_latency_ms": 12.761
+        },
+        {
+          "query_id": "OMNI-08",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.188,
+          "e2e_latency_ms": 12.363
+        },
+        {
+          "query_id": "OMNI-09",
+          "hop_type": "multi",
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 10.345,
+          "e2e_latency_ms": 12.529
+        },
+        {
+          "query_id": "OMNI-10",
+          "hop_type": "multi",
+          "recall_at_1": 0.3333,
+          "recall_at_3": 0.6667,
+          "recall_at_5": 0.6667,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/innovacion/INN-01/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.234,
+          "e2e_latency_ms": 12.904
+        },
+        {
+          "query_id": "OMNI-11",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 9.921,
+          "e2e_latency_ms": 12.95
+        },
+        {
+          "query_id": "OMNI-12",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "rr": 0.2,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "campanas_locales/escala_E0_E6"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.096,
+          "e2e_latency_ms": 12.25
+        }
+      ]
+    },
+    {
+      "mode": "ppr_title_anchors",
+      "recall_at_1": 0.6528,
+      "recall_at_3": 0.8889,
+      "recall_at_5": 0.9722,
+      "mrr": 0.8361,
+      "structural_usability_rate": 0.8333,
+      "citation_precision": 1.0,
+      "citation_grounded_response_rate": 0.8333,
+      "output_budget_saturation_rate": 0.1667,
+      "index_time_ms": 7.001,
+      "mean_query_latency_ms": 10.218,
+      "p95_query_latency_ms": 10.658,
+      "mean_prompt_tokens": 567.9,
+      "mean_generated_tokens": 146.9,
+      "mean_ttft_ms": 2.039,
+      "mean_e2e_latency_ms": 12.432,
+      "mean_tokens_per_s": 66556.3,
+      "peak_ram_mb": 0.416,
+      "per_query": [
+        {
+          "query_id": "OMNI-01",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.077,
+          "e2e_latency_ms": 12.236
+        },
+        {
+          "query_id": "OMNI-02",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "retrieved_ids": [
+            "campanas_locales/log_avances",
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.409,
+          "e2e_latency_ms": 12.848
+        },
+        {
+          "query_id": "OMNI-03",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances",
+            "campanas_locales/C-MAT-002/prereg_C-MAT-002"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 10.197,
+          "e2e_latency_ms": 12.361
+        },
+        {
+          "query_id": "OMNI-04",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campaigns/C-VIB-001/README",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campaigns/C-VIB-001/README_vibraciones"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "campaigns/C-VIB-001/README_vibraciones",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.34,
+          "e2e_latency_ms": 12.415
+        },
+        {
+          "query_id": "OMNI-05",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.658,
+          "e2e_latency_ms": 13.061
+        },
+        {
+          "query_id": "OMNI-06",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 10.38,
+          "e2e_latency_ms": 12.644
+        },
+        {
+          "query_id": "OMNI-07",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.3333,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/INN-05/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-05/informe_resultados",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 9.872,
+          "e2e_latency_ms": 12.086
+        },
+        {
+          "query_id": "OMNI-08",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 9.928,
+          "e2e_latency_ms": 12.059
+        },
+        {
+          "query_id": "OMNI-09",
+          "hop_type": "multi",
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 10.296,
+          "e2e_latency_ms": 12.409
+        },
+        {
+          "query_id": "OMNI-10",
+          "hop_type": "multi",
+          "recall_at_1": 0.3333,
+          "recall_at_3": 0.6667,
+          "recall_at_5": 0.6667,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/innovacion/INN-01/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.311,
+          "e2e_latency_ms": 12.526
+        },
+        {
+          "query_id": "OMNI-11",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 9.596,
+          "e2e_latency_ms": 11.83
+        },
+        {
+          "query_id": "OMNI-12",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "rr": 0.2,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campaigns/C-VIB-001/README",
+            "campanas_locales/escala_E0_E6"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 10.552,
+          "e2e_latency_ms": 12.708
+        }
+      ]
+    },
+    {
+      "mode": "ppr_title_anchors_cooc",
+      "recall_at_1": 0.6528,
+      "recall_at_3": 0.8889,
+      "recall_at_5": 0.8889,
+      "mrr": 0.8333,
+      "structural_usability_rate": 0.8333,
+      "citation_precision": 1.0,
+      "citation_grounded_response_rate": 0.8333,
+      "output_budget_saturation_rate": 0.1667,
+      "index_time_ms": 29.763,
+      "mean_query_latency_ms": 48.395,
+      "p95_query_latency_ms": 59.435,
+      "mean_prompt_tokens": 563.8,
+      "mean_generated_tokens": 148.0,
+      "mean_ttft_ms": 2.244,
+      "mean_e2e_latency_ms": 50.825,
+      "mean_tokens_per_s": 62551.9,
+      "peak_ram_mb": 0.891,
+      "per_query": [
+        {
+          "query_id": "OMNI-01",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 46.881,
+          "e2e_latency_ms": 49.059
+        },
+        {
+          "query_id": "OMNI-02",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-001/informe_resultados",
+            "campanas_locales/C-MAT-001/prereg_C-MAT-001.FROZEN",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 51.366,
+          "e2e_latency_ms": 54.24
+        },
+        {
+          "query_id": "OMNI-03",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances",
+            "campanas_locales/C-MAT-002/prereg_C-MAT-002"
+          ],
+          "cited_ids": [
+            "campanas_locales/C-MAT-002/informe_resultados",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 59.435,
+          "e2e_latency_ms": 61.669
+        },
+        {
+          "query_id": "OMNI-04",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campaigns/C-VIB-001/README",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campaigns/C-VIB-001/README_vibraciones"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "campaigns/C-VIB-001/README_vibraciones",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 47.053,
+          "e2e_latency_ms": 48.954
+        },
+        {
+          "query_id": "OMNI-05",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.5,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA",
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/INN-01/prereg_INN-01_sigmaA.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-01_sigmaA"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 46.034,
+          "e2e_latency_ms": 48.489
+        },
+        {
+          "query_id": "OMNI-06",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-03/informe_resultados",
+            "campanas_locales/innovacion/INN-03/prereg_INN-03_pozos_ferro.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-03_pozos_ferro"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 46.396,
+          "e2e_latency_ms": 48.775
+        },
+        {
+          "query_id": "OMNI-07",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 0.3333,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/INN-05/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-05/informe_resultados",
+            "campanas_locales/innovacion/INN-05/prereg_INN-05_dos_overlap.FROZEN",
+            "campanas_locales/innovacion/prereg_INN-05_dos_overlap"
+          ],
+          "usable": false,
+          "saturated": false,
+          "query_latency_ms": 46.506,
+          "e2e_latency_ms": 48.848
+        },
+        {
+          "query_id": "OMNI-08",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 46.955,
+          "e2e_latency_ms": 49.199
+        },
+        {
+          "query_id": "OMNI-09",
+          "hop_type": "multi",
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/resumen_baseline",
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "campanas_locales/log_avances",
+            "campanas_locales/resumen_baseline"
+          ],
+          "usable": true,
+          "saturated": true,
+          "query_latency_ms": 46.893,
+          "e2e_latency_ms": 49.16
+        },
+        {
+          "query_id": "OMNI-10",
+          "hop_type": "multi",
+          "recall_at_1": 0.3333,
+          "recall_at_3": 0.6667,
+          "recall_at_5": 0.6667,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances",
+            "campanas_locales/innovacion/INN-01/informe_resultados"
+          ],
+          "cited_ids": [
+            "campanas_locales/innovacion/INN-01/informe_resultados",
+            "campanas_locales/innovacion/cartera_innovacion",
+            "campanas_locales/log_avances"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 47.372,
+          "e2e_latency_ms": 49.69
+        },
+        {
+          "query_id": "OMNI-11",
+          "hop_type": "single",
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "rr": 1.0,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026"
+          ],
+          "cited_ids": [
+            "campanas_locales/escala_E0_E6",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 44.814,
+          "e2e_latency_ms": 47.031
+        },
+        {
+          "query_id": "OMNI-12",
+          "hop_type": "single",
+          "recall_at_1": 0.0,
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "rr": 0.1667,
+          "retrieved_ids": [
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0",
+            "campaigns/C-VIB-001/README"
+          ],
+          "cited_ids": [
+            "campaigns/C-VIB-001/README",
+            "docs/OMNISCIENCE_Documento_Maestro_2026",
+            "docs/OMNISCIENCE_PUBLICACION_v1.0.0"
+          ],
+          "usable": true,
+          "saturated": false,
+          "query_latency_ms": 51.04,
+          "e2e_latency_ms": 54.791
+        }
+      ]
+    }
+  ]
+}
